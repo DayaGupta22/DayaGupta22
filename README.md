@@ -1,90 +1,90 @@
 # 👋 Hi, I'm Dayanand Kumar Gupta
 
-💻 **Full Stack Developer (MERN)** | 🚀 Backend-Focused Engineer
-🔐 Passionate about building **scalable & secure applications**
-🎯 Focused on **real-world projects & system design**
+💻 **Full Stack Developer (MERN)** | ☕ Spring Boot Learner
+🚀 Backend Enthusiast passionate about building scalable applications
+🎯 Focused on learning real-world backend development & system design
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-* 💡 Strong interest in **Full Stack Development**
-* 🔭 Currently focused on **Backend Development & Scalability**
-* 🛠️ Building projects with **real-time & production-level features**
-* 🎯 Goal: Become a **high-level Full Stack Engineer**
+* 💡 Interested in Full Stack & Backend Development
+* 🌱 Currently learning **Java Spring Boot**
+* 🛠️ Building projects with modern web technologies
+* 🎯 Goal: Become a skilled Full Stack Engineer
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-### 💻 Frontend
+## 💻 Frontend
 
 * React.js
 * HTML5, CSS3, JavaScript
 
-### ⚙️ Backend
+## ⚙️ Backend
 
 * Node.js
 * Express.js
+* Spring Boot (Learning)
 
-### 🗄️ Database
+## 🗄️ Database
 
 * MongoDB
 * MySQL
 
-### ⚡ Real-Time & Tools
+## ⚡ Tools & Technologies
 
-* Socket.IO
 * REST APIs
 * JWT Authentication
 * Git & GitHub
 * Postman
+* Socket.IO
 
 ---
 
-## 📌 What I’m Working On
+# 📌 What I’m Learning
 
-* 🚀 Scalable backend systems
-* 📡 Real-time applications using Socket.IO
-* 🔐 Secure authentication systems
-* 🌐 Full-stack production-ready projects
+* 🚀 Backend Development with Spring Boot
+* 🔐 Authentication & Security
+* 📡 Real-time Applications
+* 🌐 Full Stack Production-Level Projects
 
 ---
 
-## 🔥 Featured Project
+# 🔥 Featured Project
 
-### 📚 Smart Attendance System
+## 📚 Smart Attendance System
 
-A full-stack QR-based attendance system with real-time tracking
+A full-stack QR-based attendance system with real-time tracking.
 
-### ✨ Key Features:
+### ✨ Features
 
 * QR Code Based Attendance
-* Live Tracking (Socket.IO)
-* Role-Based System (Student / Teacher / Admin)
+* Live Tracking using Socket.IO
+* Role-Based Access System
 * AI-Based Productivity Suggestions
 
-🔗 **GitHub Repo:**
+🔗 GitHub Repo:
 https://github.com/DayaGupta22/Smart_Attendence
 
 ---
 
-## 📊 GitHub Stats
+# 🌐 Connect With Me
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DayaGupta22\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DayaGupta22\&layout=compact\&theme=tokyonight)
-
----
-
-## 🌐 Connect With Me
-
-* 💼 LinkedIn:www.linkedin.com/in/dayanand-kumar-gupta
-
-
+* 💼 LinkedIn: [www.linkedin.com/in/dayanand-kumar-gupta](http://www.linkedin.com/in/dayanand-kumar-gupta)
 * 🐙 GitHub: https://github.com/DayaGupta22
 
 ---
+
+# ⚡ Fun Fact
+
+💡 I enjoy learning backend technologies and building scalable applications.
+
+---
+
+⭐ **"Learn continuously. Build consistently. Improve every day."**
+
 
 ## ⚡ Fun Fact
 
