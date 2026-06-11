@@ -20,13 +20,19 @@
 ## 💻 Frontend
 
 * React.js
-* HTML5, CSS3, JavaScript
+* HTML5, CSS3, JavaScript,
+* NextJs 
 
 ## ⚙️ Backend
 
 * Node.js
 * Express.js
 * Spring Boot (Learning)
+* MVC Architecture
+* RESTful API Development
+* Dependency Injection
+* Spring Data JPA
+* Hibernate ORM
 
 ## 🗄️ Database
 
